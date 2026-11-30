@@ -198,3 +198,44 @@ export const snowflake = createSkillFactory({
   iconColor: '#29B5E8',
   url: 'https://www.snowflake.com/',
 });
+export const dbt = createSkillFactory({
+  name: 'dbt',
+  icon: 'simple-icons:dbt',
+  iconColor: '#FF694B',
+  url: 'https://www.getdbt.com/',
+});
+
+export const databricks = createSkillFactory({
+  name: 'Databricks',
+  icon: 'simple-icons:databricks',
+  iconColor: '#FF3621',
+  url: 'https://www.databricks.com/',
+});
+
+export const duckdb = createSkillFactory({
+  name: 'DuckDB',
+  icon: 'simple-icons:duckdb',
+  iconColor: '#FFC107',
+  url: 'https://duckdb.org/',
+});
+
+export const githubActions = createSkillFactory({
+  name: 'GitHub Actions',
+  icon: 'simple-icons:githubactions',
+  iconColor: '#2088FF',
+  url: 'https://github.com/features/actions',
+});
+
+export const pandas = createSkillFactory({
+  name: 'pandas',
+  icon: 'simple-icons:pandas',
+  iconColor: '#150458',
+  url: 'https://pandas.pydata.org/',
+});
+
+export const scipy = createSkillFactory({
+  name: 'SciPy',
+  icon: 'simple-icons:scipy',
+  iconColor: '#8CAAE6',
+  url: 'https://scipy.org/',
+});

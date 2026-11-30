@@ -162,3 +162,13 @@ export const repository = createLinkFactory({
   name: 'Repository',
   icon: 'fa6-solid:code-branch',
 });
+
+export const googleDrive = createLinkFactory({
+  name: 'Google Drive',
+  icon: 'fa6-brands:google-drive',
+});
+
+export const colab = createLinkFactory({
+  name: 'Google Colab',
+  icon: 'simple-icons:googlecolab',
+});

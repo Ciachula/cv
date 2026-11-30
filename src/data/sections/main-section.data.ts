@@ -26,7 +26,7 @@ const mainSectionData = {
     { label: 'Website', value: 'bkdata.dev', url: 'https://bkdata.dev', fullRow: true },
   ],
   description:
-    'I’m a BI Developer with 3 years of experience turning complex data into clear, actionable insights. I specialize in designing and maintaining advanced Power BI dashboards, building scalable solutions using analytical tools, and automating processes to improve efficiency. I enjoy collaborating with business stakeholders, sharing knowledge with colleagues, and contributing to innovative data projects. My goal is to deliver high-quality BI solutions that help organizations make informed decisions and drive growth.',
+    'I’m a BI Developer with 3 years of experience turning complex data into clear, actionable insights. I specialize in designing and maintaining advanced Power BI dashboards, building scalable solutions using analytical tools, and automating processes to improve efficiency. I’m now growing towards **Data Engineering and Analytics Engineering**: building tested, documented data pipelines and data models with dbt, SQL and Python on platforms such as Databricks and DuckDB. I enjoy collaborating with business stakeholders, sharing knowledge with colleagues, and contributing to innovative data projects. My goal is to build reliable data foundations that help organizations make informed decisions and drive growth.',
   tags: [{ name: 'Open for freelance' }, { name: 'Available for mentoring' }, { name: 'Open for work in product companies' }],
   action: {
     label: 'Download CV',
