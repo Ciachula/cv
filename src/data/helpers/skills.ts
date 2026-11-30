@@ -239,3 +239,17 @@ export const scipy = createSkillFactory({
   iconColor: '#8CAAE6',
   url: 'https://scipy.org/',
 });
+
+export const git = createSkillFactory({
+  name: 'Git',
+  icon: 'simple-icons:git',
+  iconColor: '#F05032',
+  url: 'https://git-scm.com/',
+});
+
+export const airflow = createSkillFactory({
+  name: 'Apache Airflow',
+  icon: 'simple-icons:apacheairflow',
+  iconColor: '#017CEE',
+  url: 'https://airflow.apache.org/',
+});

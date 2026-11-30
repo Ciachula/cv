@@ -12,8 +12,13 @@ import cv, { hideSection, renameSkillSet, hideSkillSet, hideJob } from '@/data';
 const { config, sections } = cv(
   hideSection('portfolio'),
 
+  // Profile: the PDF keeps the previous description (the website shows the new one)
+  (draft) => {
+    draft.sections.main.description =
+      'I’m a BI Developer with 3 years of experience turning complex data into clear, actionable insights. I specialize in designing and maintaining advanced Power BI dashboards, building scalable solutions using analytical tools, and automating processes to improve efficiency. I enjoy collaborating with business stakeholders, sharing knowledge with colleagues, and contributing to innovative data projects. My goal is to deliver high-quality BI solutions that help organizations make informed decisions and drive growth.';
+  },
+
   // Skills
-  renameSkillSet('I already know', 'Technologies'),
   hideSkillSet('I want to learn'),
   renameSkillSet('I speak', 'Languages'),
 
